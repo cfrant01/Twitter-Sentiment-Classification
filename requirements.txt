@@ -1,0 +1,11 @@
+twokenize
+pandas
+textblob
+tqdm
+scikit-learn
+emoji
+spacy
+matplotlib
+seaborn
+
+torch==2.7.1+cu128
