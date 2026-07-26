@@ -2,7 +2,7 @@
 
  # Twitter Sentiment Classification: Positive vs. Negative
 
-A comprehensive sentiment analysis system for classifying Twitter posts as positive or negative using advanced NLP techniques, custom feature engineering, and machine learning.
+A comprehensive sentiment analysis system for classifying Twitter posts as positive or negative using advanced NLP techniques, custom feature engineering, and machine learning. The project was developed as part of the University of Cyprus EPL499 Natural Language Processing course.
 
 ---
 
